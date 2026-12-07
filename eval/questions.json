@@ -1,0 +1,22 @@
+{
+ "comment": "Questions about the fictional sample PDFs. 'expect' = all of these strings must appear in the answer (case-insensitive); 'page' = where the answer is; 'answerable': false = the documents don't say, so the right reply is the not-found message.",
+ "questions": [
+  {"q": "How many days of paid annual leave do full-time employees get?", "expect": ["24"], "source": "northwind_employee_handbook.pdf", "page": 2},
+  {"q": "How many unused leave days can be carried over to next year?", "expect": ["5"], "source": "northwind_employee_handbook.pdf", "page": 2},
+  {"q": "How long is paid parental leave for a primary caregiver?", "expect": ["26 weeks"], "source": "northwind_employee_handbook.pdf", "page": 2},
+  {"q": "What is the daily limit for travel meal expenses?", "expect": ["40"], "source": "northwind_employee_handbook.pdf", "page": 3},
+  {"q": "Which expenses need manager approval before paying?", "expect": ["500"], "source": "northwind_employee_handbook.pdf", "page": 3},
+  {"q": "How quickly must a lost laptop be reported?", "expect": ["1 hour"], "source": "northwind_employee_handbook.pdf", "page": 4},
+  {"q": "How many days per year can someone work from outside their home country?", "expect": ["60"], "source": "northwind_employee_handbook.pdf", "page": 4},
+  {"q": "How much does the Team plan cost and how many users does it include?", "expect": ["99", "20"], "source": "northwind_plans_sla_support.pdf", "page": 1},
+  {"q": "What uptime does the Enterprise plan commit to?", "expect": ["99.95"], "source": "northwind_plans_sla_support.pdf", "page": 2},
+  {"q": "What service credit applies if uptime drops below 99.0 percent?", "expect": ["25"], "source": "northwind_plans_sla_support.pdf", "page": 2},
+  {"q": "How fast is the first response for a priority-1 incident on Enterprise?", "expect": ["1-hour"], "source": "northwind_plans_sla_support.pdf", "page": 3},
+  {"q": "How long are backups kept?", "expect": ["30 days"], "source": "northwind_plans_sla_support.pdf", "page": 3},
+  {"q": "Which regions can customer data be hosted in?", "expect": ["Virginia", "Ireland", "Mumbai"], "source": "northwind_plans_sla_support.pdf", "page": 3},
+  {"q": "Who is the CEO of Northwind Cloud?", "answerable": false},
+  {"q": "Does Northwind Cloud offer a free plan?", "answerable": false},
+  {"q": "What is the company's office address in London?", "answerable": false},
+  {"q": "How many vacation days do part-time employees get?", "answerable": false}
+ ]
+}

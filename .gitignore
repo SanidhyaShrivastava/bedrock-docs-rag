@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.egg-info/
+index/
+uploads/
+.env
+.env*
+*.pem
+*.key
+.streamlit/secrets.toml
+.DS_Store
