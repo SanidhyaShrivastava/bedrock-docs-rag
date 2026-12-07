@@ -7,7 +7,9 @@ A small, honest document assistant:
 - It runs against your own AWS account. Your PDFs and the index stay on your machine; only the question and the
   retrieved passages are sent to Bedrock.
 
-> 2-minute walkthrough: `[VIDEO_LINK]`
+![A cited answer with its source page, time and cost](media/01_cited_answer.png)
+
+More: [it refuses when the answer isn't there](media/02_refuses_when_not_in_docs.png) · [the cheaper model, cost per answer](media/03_cheaper_model_cost_per_answer.png) · [30-second walkthrough video](media/demo_walkthrough.mp4)
 
 ## Results on the included test set
 | Answer model | Answer accuracy | Citation accuracy | Correct refusals | False refusals | Latency p50 | Cost per 100 questions (est.) |

@@ -77,6 +77,9 @@ with st.sidebar.expander("Files"):
 
 if "history" not in st.session_state:
     st.session_state.history = []
+if st.sidebar.button("Clear chat", disabled=not st.session_state.history):
+    st.session_state.history = []
+    st.rerun()
 
 
 def show(ans, model):
@@ -93,8 +96,9 @@ def show(ans, model):
                     st.caption(c.text[:600] + ("…" if len(c.text) > 600 else ""))
     elif not ans.found:
         st.caption(f"Searched {ans.searched} relevant passage(s); none contained the answer.")
-    st.caption(f"⏱ {ans.latency_ms / 1000:.1f} s · ≈ ${ans.cost_usd:.4f} · {model} · "
-               f"{ans.input_tokens + ans.embed_tokens:,} input tokens")
+    per_answer = f"${ans.cost_usd:.5f}" if ans.cost_usd < 0.001 else f"${ans.cost_usd:.4f}"
+    st.caption(f"⏱ {ans.latency_ms / 1000:.1f} s · ≈ {per_answer} per answer (≈ ${ans.cost_usd * 1000:.2f} per 1,000) · "
+               f"{model} · {ans.input_tokens + ans.embed_tokens:,} input tokens")
 
 
 for role, content, model in st.session_state.history:
